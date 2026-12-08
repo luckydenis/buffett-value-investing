@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buffett-value-investing"
+version = "0.1.0"
+description = "Методика Уоррена Баффетта для оценки акций: метрики, внутренняя стоимость, вердикт BUY/HOLD/AVOID."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["buffett"]
